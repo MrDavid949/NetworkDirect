@@ -1,6 +1,6 @@
 # NetworkDirect SPI
 
-This fork contains updates that allow building everything with Visual Studio 2022. There is no dependency on CBT (common build tools).
+This fork contains updates that allow building everything with Visual Studio 2026. There is no dependency on CBT (common build tools).
 
 The NetworkDirect architecture provides application developers with a networking interface that enables zero-copy data transfers between applications, kernel-bypass I/O generation and completion processing, and one-sided data transfer operations. The NetworkDirect service provider interface (SPI) defines the interface that NetworkDirect providers implement to expose their hardware capabilities to applications.
 
@@ -12,13 +12,13 @@ NetworkDirect SDK is available in [Nuget](https://www.nuget.org/packages/network
 
 ## Prerequisites
 
- - [Visial Studio 2022](https://visualstudio.microsoft.com/vs/)
+ - [Visial Studio 2026](https://visualstudio.microsoft.com/vs/)
 
    Please make sure to select the following workloads during installation:
     - Desktop development with C++ 
 
  ## Build
- To build, open a __Developer Command Prompt for VS 2022__ and  run ``msbuild`` from src folder.
+ To build, open a __Developer Command Prompt for VS 2026__ and  run ``msbuild`` from src folder.
 
 # Contributing
 
